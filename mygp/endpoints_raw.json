@@ -1,0 +1,1507 @@
+{
+ "com/portonics/features/usagehistory/domain/api/UsageHistoryApiService.java": [
+  {
+   "http": "GET",
+   "path": "v2/usage_history",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"v2/usage_history\") @Nullable Object fetchUsageHistory(@NotNull Continuation<? super Response<UsageHistoryResponse>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "services/v1/vas/get-subscription-details",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"services/v1/vas/get-subscription-details\") @Nullable Object getSubscribedVasServices(@NotNull Continuation<? super Response<VasServicesResponse>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/api/BannerInterface.java": [
+  {
+   "http": "PATCH",
+   "path": "delete-account-attribute",
+   "method": "PATCH",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @PATCH(\"delete-account-attribute\") @Nullable Object deleteBanner(@Body @NotNull Map<String, String> map, @NotNull Continuation<? super Response<DeleteBannerResponse>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "banners-by-keyword/{keyword}",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"banners-by-keyword/{keyword}\")"
+  },
+  {
+   "http": "GET",
+   "path": "other-operator/banners-by-keyword/{keyword}",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"other-operator/banners-by-keyword/{keyword}\")"
+  },
+  {
+   "http": "PATCH",
+   "path": "update-account-attribute",
+   "method": "PATCH",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @PATCH(\"update-account-attribute\") @Nullable Object updateBanner(@Body @NotNull Map<String, Banner> map, @NotNull Continuation<? super Response<UpdateBannerResponse>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/api/BiometricService.java": [
+  {
+   "http": "GET",
+   "path": "v1/customers/get-id-document",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"v1/customers/get-id-document\") @Nullable Object getDocType(@NotNull Continuation<? super Response<BiometricDocType>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "v1/customers/biometric-msisdn",
+   "method": "POST",
+   "params": [
+    "@Field(msisdn)",
+    "@Field(lastFourDigitId)"
+   ],
+   "sig": " @POST(\"v1/customers/biometric-msisdn\") @Nullable Object getSimList(@Field(\"msisdn\") @NotNull String str, @Field(\"lastFourDigitId\") @NotNull String str2, @NotNull Continuation<? super Response<SimList>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/api/DeviceCampaignInterface.java": [
+  {
+   "http": "GET",
+   "path": "catalogs/v1/cmp/get-device-offers",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"catalogs/v1/cmp/get-device-offers\") @Nullable Object getDeviceOffers(@NotNull Continuation<? super Response<DeviceCampaignPackItem>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/api/DynamicPageInterface.java": [
+  {
+   "http": "GET",
+   "path": "pages/{slug}",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"pages/{slug}\")"
+  },
+  {
+   "http": "GET",
+   "path": "other-operator/pages/{slug}",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"other-operator/pages/{slug}\")"
+  }
+ ],
+ "com/portonics/mygp/api/GamificationInterface.java": [
+  {
+   "http": "GET",
+   "path": "v1/gamification/challenges",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"v1/gamification/challenges\") @Nullable Object getChallenges(@NotNull Continuation<? super Response<GamificationResponse>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/api/GenericSBApiService.java": [
+  {
+   "http": "GET",
+   "path": "v1/sbcontents/get-content-by-id",
+   "method": "GET",
+   "params": [
+    "@Query(partner)",
+    "@Query(category)",
+    "@Query(content_id)"
+   ],
+   "sig": " @GET(\"v1/sbcontents/get-content-by-id\") @Nullable Object getGenericSBContentById(@NotNull @Query(\"partner\") String str, @NotNull @Query(\"category\") String str2, @NotNull @Query(\"content_id\") String str3, @NotNull Continuation<? super Response<SpecificSbContentResponse>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "v1/sbcontents/get-content-by-id",
+   "method": "GET",
+   "params": [
+    "@Query(partner)",
+    "@Query(streaming_url)"
+   ],
+   "sig": " @GET(\"v1/sbcontents/get-content-by-id\") @Nullable Object getGenericSBContentByIdForOldDeeplink(@NotNull @Query(\"partner\") String str, @NotNull @Query(\"streaming_url\") String str2, @NotNull Continuation<? super Response<SpecificSbContentResponse>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/api/GiftPackInterface.java": [
+  {
+   "http": "GET",
+   "path": "v1/customers/gifts",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"v1/customers/gifts\") @Nullable Object fetchCustomersGift(@NotNull Continuation<? super Response<ReceiverGiftsResponse>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "gift-cards",
+   "method": "GET",
+   "params": [
+    "@Query(offset)",
+    "@Query(limit)"
+   ],
+   "sig": " @GET(\"gift-cards\") @Nullable Object fetchGiftCards(@Query(\"offset\") int i10, @Query(\"limit\") int i11, @NotNull Continuation<? super Response<PackGiftingCardResponse>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/api/LiveScoreApiService.java": [
+  {
+   "http": "GET",
+   "path": "sports/v2/{sportsType}/fixtures",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"sports/v2/{sportsType}/fixtures\")"
+  }
+ ],
+ "com/portonics/mygp/api/PaymentHistoryInterface.java": [
+  {
+   "http": "GET",
+   "path": "orders/v1/bill-payments",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"orders/v1/bill-payments\") @Nullable Object getPaymentHistory(@NotNull Continuation<? super Response<PaymentHistory>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/api/UniversalInterface.java": [
+  {
+   "http": "GET",
+   "path": "tps/v2/news",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"tps/v2/news\") @Nullable Object getUniversalNews(@NotNull Continuation<? super Response<UniversalNews>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/api/PaymentMethodBindingApiInterface.java": [
+  {
+   "http": "POST",
+   "path": "payment-gateway/bind/{paymentMethodId}",
+   "method": "POST",
+   "params": [],
+   "sig": " @POST(\"payment-gateway/bind/{paymentMethodId}\")"
+  },
+  {
+   "http": "GET",
+   "path": "v2/payment-methods",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"v2/payment-methods\") @Nullable Object getPaymentMethods(@NotNull Continuation<? super Response<PaymentMethodsResponse>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "payment-gateway/unbind/{paymentMethodId}",
+   "method": "POST",
+   "params": [],
+   "sig": " @POST(\"payment-gateway/unbind/{paymentMethodId}\")"
+  }
+ ],
+ "com/portonics/mygp/api/WhatsNewApi.java": [
+  {
+   "http": "GET",
+   "path": "v1/whats_new/{version}",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"v1/whats_new/{version}\")"
+  }
+ ],
+ "com/portonics/mygp/api/SettingsPostApiService.java": [
+  {
+   "http": "POST",
+   "path": "/mygpapi/v1/customer/personalized/app-settings/dnd",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"/mygpapi/v1/customer/personalized/app-settings/dnd\") @Nullable Object postDNDStatus(@Body @NotNull DNDStatusRequest dNDStatusRequest, @NotNull Continuation<? super Response<DNDStatusResponse>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/api/ResetPinPostApiService.java": [
+  {
+   "http": "POST",
+   "path": "/mygpapi/balance-transfer/reset-pin/initiate",
+   "method": "POST",
+   "params": [],
+   "sig": " @POST(\"/mygpapi/balance-transfer/reset-pin/initiate\") @Nullable Object getResetPinInitiate(@NotNull Continuation<? super Response<PinResetInitiateResponse>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "/mygpapi/balance-transfer/reset-pin/otp-verify",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"/mygpapi/balance-transfer/reset-pin/otp-verify\") @Nullable Object pinResetOtpVerification(@Body @NotNull PinResetOtpVerificationRequest pinResetOtpVerificationRequest, @NotNull Continuation<? super Response<PinResetOtpVerificationResponse>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "/mygpapi/balance-transfer/reset-pin",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"/mygpapi/balance-transfer/reset-pin\") @Nullable Object pinResetRequest(@Body @NotNull PinResetRequest pinResetRequest, @NotNull Continuation<? super Response<PinResetResponse>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/api/DrmTokenApiService.java": [
+  {
+   "http": "POST",
+   "path": "services/v1/drm/{partner}/get-token",
+   "method": "POST",
+   "params": [],
+   "sig": " @POST(\"services/v1/drm/{partner}/get-token\")"
+  }
+ ],
+ "com/portonics/mygp/api/EBillInterface.java": [
+  {
+   "http": "DELETE",
+   "path": "customers/deactivate-ebill",
+   "method": "DELETE",
+   "params": [],
+   "sig": " @DELETE(\"customers/deactivate-ebill\") @Nullable Object deactivateEBill(@NotNull Continuation<? super Response<EBillStatus>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "customers/get-ebill-info",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"customers/get-ebill-info\") @Nullable Object fetchEBillStatus(@NotNull Continuation<? super Response<EBillStatus>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "tps/v2/location",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"tps/v2/location\") @Nullable Object fetchLocations(@NotNull Continuation<? super Response<EBillLocation>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "customer/ebill-address",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"customer/ebill-address\") @Nullable Object getAddressStatus(@NotNull Continuation<? super Response<EBillAddressStatus>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "v1/customers/{msisdn}/query-customer-type",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"v1/customers/{msisdn}/query-customer-type\")"
+  },
+  {
+   "http": "POST",
+   "path": "customers/generate-ebill-otp",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"customers/generate-ebill-otp\") @Nullable Object getEBillEmailActivationOTP(@Body @NotNull com.google.gson.h hVar, @NotNull Continuation<? super Response<EBillStatus>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "customer/ebill-address",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"customer/ebill-address\") @Nullable Object saveNewAddress(@Body @NotNull com.google.gson.h hVar, @NotNull Continuation<? super Response<EBillAddressSubmit>> continuation);"
+  },
+  {
+   "http": "PUT",
+   "path": "customers/activate-ebill",
+   "method": "PUT",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @PUT(\"customers/activate-ebill\") @Nullable Object verifyEBillOTP(@Body @NotNull com.google.gson.h hVar, @NotNull Continuation<? super Response<EBillStatus>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/api/FlexiplanInterface.java": [
+  {
+   "http": "GET",
+   "path": "catalogs/v2/flexiplans",
+   "method": "GET",
+   "params": [
+    "@Query(hash)",
+    "@Query(offer_id)"
+   ],
+   "sig": " @GET(\"catalogs/v2/flexiplans\") @Nullable Object getFlexiplan(@NotNull @Query(\"hash\") String str, @Nullable @Query(\"offer_id\") String str2, @NotNull Continuation<? super Response<FlexiPlan>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "flexiplan/api/v2/get_plan_list/chunk",
+   "method": "GET",
+   "params": [
+    "@Query(voice)",
+    "@Query(data)",
+    "@Query(4g)",
+    "@Query(bioscope)",
+    "@Query(sms)",
+    "@Query(validity)",
+    "@Query(offer_id)"
+   ],
+   "sig": " @GET(\"flexiplan/api/v2/get_plan_list/chunk\") @Nullable Object getFlexiplanChunk(@Query(\"voice\") int i10, @Query(\"data\") int i11, @Query(\"4g\") int i12, @Query(\"bioscope\") int i13, @Query(\"sms\") int i14, @Query(\"validity\") int i15, @Nullable @Query(\"offer_id\") String str, @NotNull Continuation<? supe"
+  },
+  {
+   "http": "POST",
+   "path": "v2/flexiplan/purchase",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"v2/flexiplan/purchase\") @Nullable Object purchaseFlexiplan(@Body @NotNull com.google.gson.h hVar, @NotNull Continuation<? super Response<ApiResult>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/api/MultiLoginInterface.java": [
+  {
+   "http": "POST",
+   "path": "v2/account-links/{request_id}",
+   "method": "POST",
+   "params": [],
+   "sig": " @POST(\"v2/account-links/{request_id}\")"
+  },
+  {
+   "http": "GET",
+   "path": "v2/account-links/{request_id}",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"v2/account-links/{request_id}\")"
+  },
+  {
+   "http": "PATCH",
+   "path": "v2/account-links/{request_id}",
+   "method": "PATCH",
+   "params": [],
+   "sig": " @PATCH(\"v2/account-links/{request_id}\")"
+  },
+  {
+   "http": "DELETE",
+   "path": "v2/account-links/remove-child/{child_msisdn}",
+   "method": "DELETE",
+   "params": [],
+   "sig": " @DELETE(\"v2/account-links/remove-child/{child_msisdn}\")"
+  },
+  {
+   "http": "DELETE",
+   "path": "v2/account-links/remove-parent/{parent_msisdn}",
+   "method": "DELETE",
+   "params": [],
+   "sig": " @DELETE(\"v2/account-links/remove-parent/{parent_msisdn}\")"
+  },
+  {
+   "http": "POST",
+   "path": "v2/account-links",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"v2/account-links\") @Nullable Object requestLinking(@Body @NotNull com.google.gson.h hVar, @NotNull Continuation<? super Response<MultiLoginResponse>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/api/PartnerInterface.java": [
+  {
+   "http": "GET",
+   "path": "tps/shemaroome/contents",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"tps/shemaroome/contents\") @Nullable Object fetchShemaroomeContent(@NotNull Continuation<? super Response<PartnerServiceContentData>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/api/PromotionInterface.java": [
+  {
+   "http": "GET",
+   "path": "v2/vouchers",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"v2/vouchers\") @Nullable Object getPromotions(@NotNull Continuation<? super Response<PromotionOffer>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "v2/voucher",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"v2/voucher\") @Nullable Object redeemPromotion(@Body @NotNull com.google.gson.h hVar, @NotNull Continuation<? super Response<PromotionRedeem>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/api/ReferEarnInterface.java": [
+  {
+   "http": "PUT",
+   "path": "rne/v2/accept",
+   "method": "PUT",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @PUT(\"rne/v2/accept\") @Nullable Object acceptReferral(@Body @NotNull com.google.gson.h hVar, @NotNull Continuation<? super Response<ReferralAccept>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "rne/v2/get-history",
+   "method": "GET",
+   "params": [
+    "@Query(page)",
+    "@Query(limit)"
+   ],
+   "sig": " @GET(\"rne/v2/get-history\") @Nullable Object fetchReferHistory(@Query(\"page\") int i10, @Query(\"limit\") int i11, @NotNull Continuation<? super Response<ReferralModelBase>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "rne/v2/invite",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"rne/v2/invite\") @Nullable Object inviteContact(@Body @NotNull com.google.gson.h hVar, @NotNull Continuation<? super Response<ReferralInviteResponse>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "rne/v2/profile",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"rne/v2/profile\") @Nullable Object referProfile(@NotNull Continuation<? super Response<ReferralModelBase>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/api/ReferralInterface.java": [
+  {
+   "http": "GET",
+   "path": "referral-service",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"referral-service\") Call<ReferralTracker> getServices();"
+  }
+ ],
+ "com/portonics/mygp/api/SettingsGetApiService.java": [
+  {
+   "http": "POST",
+   "path": "/mygpapi/tps/v1/news/breaking-news-topic",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"/mygpapi/tps/v1/news/breaking-news-topic\") @Nullable Object breakingNewsTopicsSubscribe(@Body @NotNull com.google.gson.h hVar, @NotNull Continuation<? super Response<NewsTopicSubscribeResponse>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "/mygpapi/tps/v1/news/breaking-news-topic",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"/mygpapi/tps/v1/news/breaking-news-topic\") @Nullable Object getBreakingNewsTopics(@NotNull Continuation<? super Response<BreakingNewsTopicsResponse>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "/mygpapi/v1/customer/personalized/app-settings",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"/mygpapi/v1/customer/personalized/app-settings\") @Nullable Object getSettings(@NotNull Continuation<? super Response<AppSettingsResponse>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/api/Zee5Interface.java": [
+  {
+   "http": "POST",
+   "path": "v2/zee5/tokens",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"v2/zee5/tokens\") @Nullable Object getToken(@Body @NotNull com.google.gson.h hVar, @NotNull Continuation<? super Response<Zee5Token>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "v2/zee5/contents",
+   "method": "GET",
+   "params": [
+    "@Query(hash)"
+   ],
+   "sig": " @GET(\"v2/zee5/contents\") @Nullable Object getZee5Catalogs(@Nullable @Query(\"hash\") String str, @NotNull Continuation<? super Response<Zee5Catalog>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/api/BalanceInterface.java": [
+  {
+   "http": "GET",
+   "path": "balance",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"balance\") @Nullable Object getBalance(@NotNull Continuation<? super Response<Balance>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "balance-status",
+   "method": "GET",
+   "params": [
+    "@Query(is_bs)"
+   ],
+   "sig": " @GET(\"balance-status\") @Nullable Object getBalanceStatus(@Nullable @Query(\"is_bs\") String str, @NotNull Continuation<? super Response<BalanceStatusResponse>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "current-usage",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"current-usage\") @Nullable Object getCurrentUsage(@NotNull Continuation<? super Response<Usage>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "emergency-balance",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"emergency-balance\") @Nullable Object getEmergencyBalance(@NotNull Continuation<? super Response<EmergencyBalance>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "internet-renew",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"internet-renew\") @Nullable Object renewPack(@Body @NotNull PackRenewRequest packRenewRequest, @NotNull Continuation<? super Response<PackRenewResponse>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "emergency-balance",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"emergency-balance\") @Nullable Object requestEmergencyBalance(@Body @NotNull com.google.gson.h hVar, @NotNull Continuation<? super Response<Map<String, String>>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "v1/retailer-commission",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"v1/retailer-commission\") @Nullable Object submitRetailerCode(@Body @NotNull com.google.gson.h hVar, @NotNull Continuation<? super Response<SubmitRetailerCodeResponse>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/api/NewsInterface.java": [
+  {
+   "http": "GET",
+   "path": "tps/v3/news",
+   "method": "GET",
+   "params": [
+    "@Query(topic)",
+    "@Query(source)",
+    "@Query(offset)",
+    "@Query(limit)"
+   ],
+   "sig": " @GET(\"tps/v3/news\") @Nullable Object getNewsByTopicAndSource(@Nullable @Query(\"topic\") String str, @Nullable @Query(\"source\") String str2, @Nullable @Query(\"offset\") Integer num, @Nullable @Query(\"limit\") Integer num2, @NotNull Continuation<? super Response<UniversalNews>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "tps/v3/news/discover",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"tps/v3/news/discover\") @Nullable Object getNewsPreload(@NotNull Continuation<? super Response<UniversalNews>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/api/VasServiceInterface.java": [
+  {
+   "http": "GET",
+   "path": "services/v1/vas/categories/appcity",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"services/v1/vas/categories/appcity\") @Nullable Object getAppCityCategories(@NotNull Continuation<? super Response<VasCategoryResponse>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "services/v1/vas/services/appcity",
+   "method": "GET",
+   "params": [
+    "@Query(categoryId)"
+   ],
+   "sig": " @GET(\"services/v1/vas/services/appcity\") @Nullable Object getAppCityServiceList(@Query(\"categoryId\") int i10, @NotNull Continuation<? super Response<VasServicesResponse>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "mca",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"mca\") @Nullable Object getMcaStatus(@NotNull Continuation<? super Response<Map<String, String>>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "services/v1/vas/get-subscription-details",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"services/v1/vas/get-subscription-details\") @Nullable Object getSubscribedVasServices(@NotNull Continuation<? super Response<VasServicesResponse>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "catalogs/services/v1/vas/get-categories",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"catalogs/services/v1/vas/get-categories\") @Nullable Object getVasCategories(@NotNull Continuation<? super Response<VasCategoryResponse>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "services/v1/vas/get-history",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"services/v1/vas/get-history\") @Nullable Object getVasHistory(@NotNull Continuation<? super Response<VasHistoryResponse>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "catalogs/services/v1/vas/get-services",
+   "method": "GET",
+   "params": [
+    "@Query(category_id)"
+   ],
+   "sig": " @GET(\"catalogs/services/v1/vas/get-services\") @Nullable Object getVasServices(@Query(\"category_id\") int i10, @NotNull Continuation<? super Response<VasServicesResponse>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "wt/status",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"wt/status\") @Nullable Object getWelcomeTuneStatus(@NotNull Continuation<? super Response<Map<String, String>>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "mca",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"mca\") @Nullable Object setMcaStatus(@Body @NotNull com.google.gson.h hVar, @NotNull Continuation<? super Response<Map<String, String>>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "services/v1/vas/set-status",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"services/v1/vas/set-status\") @Nullable Object setVasStatus(@Body @NotNull com.google.gson.h hVar, @NotNull Continuation<? super Response<VasSetStatusResponse>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "services/v1/vas/set-status",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"services/v1/vas/set-status\") @Nullable Object setVasStatusStopAll(@Body @NotNull AppCityStopAllService appCityStopAllService, @NotNull Continuation<? super Response<VasSetStatusResponse>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/api/LoginGamificationInterface.java": [
+  {
+   "http": "POST",
+   "path": "v2/gamification/daily-login/claim",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"v2/gamification/daily-login/claim\") @Nullable Object claimGpPoint(@Body @NotNull RequestBody requestBody, @NotNull Continuation<? super Response<PostResult>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "v2/gamification/daily-login",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"v2/gamification/daily-login\") @Nullable Object getLoginStreakInfo(@NotNull Continuation<? super Response<DailyLoginStreakInfo>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/api/NetworkComplainInterface.java": [
+  {
+   "http": "GET",
+   "path": "common/v1/network-complain-feedbacks/{id}",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"common/v1/network-complain-feedbacks/{id}\")"
+  },
+  {
+   "http": "GET",
+   "path": "common/v1/network-complain-feedbacks",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"common/v1/network-complain-feedbacks\") @Nullable Object getNetworkComplainFeedbacks(@NotNull Continuation<? super Response<NetworkFeedbacks>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "common/v1/network-complain-questionnaires",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"common/v1/network-complain-questionnaires\") @Nullable Object getNetworkComplainQuestionnaires(@NotNull Continuation<? super Response<NetworkQuestionnaire>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "common/v1/network-complain-feedbacks",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"common/v1/network-complain-feedbacks\") @Nullable Object postNetworkComplain(@Body @NotNull RequestBody requestBody, @NotNull Continuation<? super Response<PostResult>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/api/SmsPreferenceInterface.java": [
+  {
+   "http": "GET",
+   "path": "customers/v1/sms-preference/current",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"customers/v1/sms-preference/current\") @Nullable Object getCurrentSmsPreference(@NotNull Continuation<? super Response<SmsReference>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "services/v1/sms-preference/set",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"services/v1/sms-preference/set\") @Nullable Object setSmsPreference(@Body @NotNull RequestBody requestBody, @NotNull Continuation<? super Response<PostResult>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/api/MyPlanAutoRenewalInterface.java": [
+  {
+   "http": "GET",
+   "path": "get-myplan-info",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"get-myplan-info\") Call<MyPlanDetails> getMyPlanDetails();"
+  },
+  {
+   "http": "POST",
+   "path": "v1/services/customers/{msisdn}/myPlanOptOut",
+   "method": "POST",
+   "params": [],
+   "sig": " @POST(\"v1/services/customers/{msisdn}/myPlanOptOut\")"
+  },
+  {
+   "http": "POST",
+   "path": "v1/services/customers/{msisdn}/setMyPlanAutoRenewStatus",
+   "method": "POST",
+   "params": [],
+   "sig": " @POST(\"v1/services/customers/{msisdn}/setMyPlanAutoRenewStatus\")"
+  }
+ ],
+ "com/portonics/mygp/api/AuthInterface.java": [
+  {
+   "http": "POST",
+   "path": "auth/link/token",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"auth/link/token\") @Nullable Object getLinkToken(@Tag @NotNull String str, @Body @NotNull com.google.gson.h hVar, @NotNull Continuation<? super Response<Auth>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "v2/otp-login",
+   "method": "GET",
+   "params": [
+    "@Query(msisdn)"
+   ],
+   "sig": " @GET(\"v2/otp-login\") @Nullable Object getOtp(@NotNull @Query(\"msisdn\") String str, @NotNull Continuation<? super Response<OtpResponse>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "v2/oauth/connectid/get-token/android",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"v2/oauth/connectid/get-token/android\") @Nullable Object getToken(@Body @NotNull com.google.gson.h hVar, @NotNull Continuation<? super Response<Auth>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "v2/oauth/connectid/get-token/android",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"v2/oauth/connectid/get-token/android\") @Nullable Object getTokenAsync(@Body @NotNull com.google.gson.h hVar, @NotNull Continuation<? super N> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "logout",
+   "method": "GET",
+   "params": [
+    "@Header(Authorization)"
+   ],
+   "sig": " @GET(\"logout\") @NotNull Call<ResponseBody> logout(@Header(\"Authorization\") @NotNull String bearerAuth);"
+  },
+  {
+   "http": "GET",
+   "path": "logout-from-all-device",
+   "method": "GET",
+   "params": [
+    "@Header(Authorization)"
+   ],
+   "sig": " @GET(\"logout-from-all-device\") @NotNull Call<ResponseBody> logoutAll(@Header(\"Authorization\") @NotNull String bearerAuth);"
+  },
+  {
+   "http": "POST",
+   "path": "v2/code",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"v2/code\") @Nullable Object postCode(@Body @NotNull Map<String, String> map, @NotNull Continuation<? super Response<Auth>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "v2/otp-login",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"v2/otp-login\") @Nullable Object postOtp(@Body @NotNull Map<String, String> map, @NotNull Continuation<? super Response<Auth>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/api/BioscopeInterface.java": [
+  {
+   "http": "GET",
+   "path": "bioscope/category/{category}",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"bioscope/category/{category}\")"
+  },
+  {
+   "http": "GET",
+   "path": "bioscope/content/{bongo_id}/{type}/{slug}",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"bioscope/content/{bongo_id}/{type}/{slug}\")"
+  },
+  {
+   "http": "PUT",
+   "path": "bioscope/notify",
+   "method": "PUT",
+   "params": [
+    "@Header(Content-Type)",
+    "@Header(Token)",
+    "@Header(UUID)",
+    "@Body"
+   ],
+   "sig": " @PUT(\"bioscope/notify\") nb.o<BioscopeModelBase> putNotify(@Header(\"Content-Type\") String str, @Header(\"Token\") String str2, @Header(\"UUID\") String str3, @Body m mVar);"
+  }
+ ],
+ "com/portonics/mygp/api/apicallermodule/AccountInterface.java": [
+  {
+   "http": "GET",
+   "path": "me",
+   "method": "GET",
+   "params": [
+    "@Query(hash)",
+    "@HeaderMap"
+   ],
+   "sig": " @GET(\"me\") @Nullable Object me(@HeaderMap @NotNull Map<String, String> map, @NotNull @Query(\"hash\") String str, @NotNull Continuation<? super Response<Me>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/api/apicallermodule/GrossOfferInterface.java": [
+  {
+   "http": "GET",
+   "path": "ga-offer-details",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"ga-offer-details\") @Nullable Object getGAUsage(@NotNull Continuation<? super Response<GAOffersDetail>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/covid19/Covid19Api.java": [
+  {
+   "http": "GET",
+   "path": "corona/is-eligible",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"corona/is-eligible\") @Nullable Object getEligible(@Tag @NotNull String str, @NotNull Continuation<? super Response<j>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "corona/track-location",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"corona/track-location\") @Nullable Object postLocations(@Body @NotNull ApiData<List<p>> apiData, @Tag @NotNull String str, @NotNull Continuation<? super Response<ApiResult>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/data/GpStarApi.java": [
+  {
+   "http": "GET",
+   "path": "loyalty/balance",
+   "method": "GET",
+   "params": [
+    "@Header(Cache-Control)"
+   ],
+   "sig": " @GET(\"loyalty/balance\") @Nullable Object getStarLoyaltyStatus(@Header(\"Cache-Control\") @Nullable String str, @NotNull Continuation<? super Response<GpStarLoyaltyStatus>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "v2/star/offers/{starId}",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"v2/star/offers/{starId}\")"
+  },
+  {
+   "http": "GET",
+   "path": "v3/star/offers/{starId}",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"v3/star/offers/{starId}\")"
+  },
+  {
+   "http": "GET",
+   "path": "star/target-query/{starId}",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"star/target-query/{starId}\")"
+  },
+  {
+   "http": "POST",
+   "path": "star/offer",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"star/offer\") @Nullable Object redeemStarOffer(@Body @NotNull GpStarOfferItemRedeem gpStarOfferItemRedeem, @NotNull Continuation<? super Response<ApiResult>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/data/BlockSimInterface.java": [
+  {
+   "http": "POST",
+   "path": "v1/lostsim/post-document",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"v1/lostsim/post-document\") @Nullable Object blockSim(@Body @NotNull com.google.gson.h hVar, @NotNull Continuation<? super Response<BlockSimResponse>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "v1/lostsim/get-document",
+   "method": "GET",
+   "params": [
+    "@Query(bPartyMsisdn)"
+   ],
+   "sig": " @GET(\"v1/lostsim/get-document\") @Nullable Object getDocType(@NotNull @Query(\"bPartyMsisdn\") String str, @NotNull Continuation<? super Response<DocType>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/data/QrPackInterface.java": [
+  {
+   "http": "POST",
+   "path": "internet-activate/_qr",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"internet-activate/_qr\") @Nullable Object activateQrPack(@Body @NotNull com.google.gson.h hVar, @NotNull Continuation<? super QrPackResponse> continuation);"
+  }
+ ],
+ "com/portonics/mygp/feature/bkashsignup/bkashsdk/api/EkycService.java": [
+  {
+   "http": "POST",
+   "path": "api/partner/GP_CUSTOMER/initialize",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"api/partner/GP_CUSTOMER/initialize\") @Nullable Object init(@Body @NotNull EkycInitRequest ekycInitRequest, @NotNull Continuation<? super Response<EkycInitResponse>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/feature/dynamicpage/api/DynamicPageInterface.java": [
+  {
+   "http": "GET",
+   "path": "pages/{slug}",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"pages/{slug}\")"
+  },
+  {
+   "http": "GET",
+   "path": "other-operator/pages/{slug}",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"other-operator/pages/{slug}\")"
+  }
+ ],
+ "com/portonics/mygp/feature/prime/data/PrimeApiService.java": [
+  {
+   "http": "GET",
+   "path": "tps/location/districts",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"tps/location/districts\") @Nullable Object getDistrict(@NotNull Continuation<? super Response<District>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "v2/migration/eligible/pre2post",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"v2/migration/eligible/pre2post\") @Nullable Object getMigrationEligibility(@NotNull Continuation<? super Response<MigrationEligibilityResponse>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "/mygpapi/v1/prime/{category}",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"/mygpapi/v1/prime/{category}\")"
+  }
+ ],
+ "com/portonics/mygp/feature/prime/data/PrimePostApiService.java": [
+  {
+   "http": "POST",
+   "path": "migrations/{serviceClass}",
+   "method": "POST",
+   "params": [],
+   "sig": " @POST(\"migrations/{serviceClass}\")"
+  },
+  {
+   "http": "POST",
+   "path": "migration/pre2post",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"migration/pre2post\") @Nullable Object migrateToPostPaid(@Body @NotNull h hVar, @NotNull Continuation<? super Response<CommonStatus>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/feature/stscomplain/domain/api/ComplainApiService.java": [
+  {
+   "http": "GET",
+   "path": "v1/sts-complain",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"v1/sts-complain\") @Nullable Object fetchComplains(@NotNull Continuation<? super Response<ComplainResponse>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/ui/NotificationApiService.java": [
+  {
+   "http": "GET",
+   "path": "/notifications",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"/notifications\") @Nullable Object getNotifications(@NotNull Continuation<? super Response<NotificationResult>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/ui/account/AccountApiService.java": [
+  {
+   "http": "GET",
+   "path": "/mygpapi/v1/my-accounts",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"/mygpapi/v1/my-accounts\") @Nullable Object getAccountData(@NotNull Continuation<? super Response<AccountResponse>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "/mygpapi/v1/my-accounts",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"/mygpapi/v1/my-accounts\") @Nullable Object getAccountDataNoCache(@NotNull Continuation<? super Response<AccountResponse>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "/mygpapi/v1/my-accounts",
+   "method": "GET",
+   "params": [
+    "@Query(page)"
+   ],
+   "sig": " @GET(\"/mygpapi/v1/my-accounts\") @Nullable Object getAccountPageData(@NotNull @Query(\"page\") String str, @NotNull Continuation<? super Response<AccountResponse>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "/mygpapi/v1/my-accounts",
+   "method": "GET",
+   "params": [
+    "@Query(page)"
+   ],
+   "sig": " @GET(\"/mygpapi/v1/my-accounts\") @Nullable Object getAccountPageDataNoCache(@NotNull @Query(\"page\") String str, @NotNull Continuation<? super Response<AccountResponse>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "/mygpapi/sim-status",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"/mygpapi/sim-status\") @Nullable Object getSimStatus(@NotNull Continuation<? super Response<SimStatusResponse>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/ui/auto_pay/api/AutoPayApiInterface.java": [
+  {
+   "http": "POST",
+   "path": "v1/auto-payment/pay",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"v1/auto-payment/pay\") @Nullable Object autoPaySubscription(@Body @NotNull AutoPaySubscriptionRequest autoPaySubscriptionRequest, @NotNull Continuation<? super Response<BaseResponse<AutoPayResponse>>> continuation);"
+  },
+  {
+   "http": "DELETE",
+   "path": "v1/auto-payment/{id}/cancel",
+   "method": "DELETE",
+   "params": [],
+   "sig": " @DELETE(\"v1/auto-payment/{id}/cancel\")"
+  },
+  {
+   "http": "GET",
+   "path": "v1/auto-payment/subscription-list",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"v1/auto-payment/subscription-list\") @Nullable Object autoPaySubscriptionList(@NotNull Continuation<? super Response<BaseResponse<AutoPaySubscriptionListResponse>>> continuation);"
+  },
+  {
+   "http": "PUT",
+   "path": "v1/auto-payment/{id}/update",
+   "method": "PUT",
+   "params": [],
+   "sig": " @PUT(\"v1/auto-payment/{id}/update\")"
+  },
+  {
+   "http": "GET",
+   "path": "v1/auto-payment/recent-recharge-numbers-list",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"v1/auto-payment/recent-recharge-numbers-list\") @Nullable Object recentRechargeMsisdnList(@NotNull Continuation<? super Response<BaseResponse<List<String>>>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "v1/msisdn-validator/validate",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"v1/msisdn-validator/validate\") @Nullable Object validateMsisdn(@Body @NotNull ValidateMsisdnRequest validateMsisdnRequest, @NotNull Continuation<? super Response<BaseResponse<MsisdnStatus>>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/ui/bkash_sign_up/data/api/BkashApiService.java": [
+  {
+   "http": "GET",
+   "path": "api/auth/appStatus",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"api/auth/appStatus\") @Nullable Object getStatus(@NotNull Continuation<? super Response<StatusResponse>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "api/partner/GP_CUSTOMER/otp/send",
+   "method": "POST",
+   "params": [
+    "@Header(deviceFingerprint)",
+    "@Body"
+   ],
+   "sig": " @POST(\"api/partner/GP_CUSTOMER/otp/send\") @Nullable Object sendOtp(@Header(\"deviceFingerprint\") @NotNull String str, @Body @NotNull SignedPartnerOtpSendRequest signedPartnerOtpSendRequest, @NotNull Continuation<? super Response<Void>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "api/partner/GP_CUSTOMER/otp/sendUnsigned",
+   "method": "POST",
+   "params": [
+    "@Header(deviceFingerprint)",
+    "@Body"
+   ],
+   "sig": " @POST(\"api/partner/GP_CUSTOMER/otp/sendUnsigned\") @Nullable Object sendUnsignedOtp(@Header(\"deviceFingerprint\") @NotNull String str, @Body @NotNull UnsignedPartnerOtpSendRequest unsignedPartnerOtpSendRequest, @NotNull Continuation<? super Response<Void>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "api/partner/GP_CUSTOMER/otp/verify",
+   "method": "POST",
+   "params": [
+    "@Header(deviceFingerprint)",
+    "@Body"
+   ],
+   "sig": " @POST(\"api/partner/GP_CUSTOMER/otp/verify\") @Nullable Object verifyOtp(@Header(\"deviceFingerprint\") @NotNull String str, @Body @NotNull VerifyOtpRequest verifyOtpRequest, @NotNull Continuation<? super Response<VerifyOtpResponse>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/ui/churnBackOffers/domain/ChurnBackOfferApiService.java": [
+  {
+   "http": "GET",
+   "path": "v2/cmp-offers?churn_user_offers=1",
+   "method": "GET",
+   "params": [
+    "@Query(filter_msisdn)"
+   ],
+   "sig": " @GET(\"v2/cmp-offers?churn_user_offers=1\") @Nullable Object fetchChurnBackOffer(@NotNull @Query(\"filter_msisdn\") String str, @NotNull Continuation<? super Response<ChurnBackOffer>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/ui/dynamicPageV2/data/DynamicPageV2Api.java": [
+  {
+   "http": "GET",
+   "path": "feature-pages/{featureName}",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"feature-pages/{featureName}\")"
+  }
+ ],
+ "com/portonics/mygp/ui/profile/data/network/ProfileApiService.java": [
+  {
+   "http": "GET",
+   "path": "profile",
+   "method": "GET",
+   "params": [
+    "@Query(bs_user)",
+    "@Query(service_class)"
+   ],
+   "sig": " @GET(\"profile\") @Nullable Object getProfile(@Nullable @Query(\"bs_user\") Integer num, @Nullable @Query(\"service_class\") Integer num2, @NotNull Continuation<? super Response<Profile>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "profile",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"profile\") @JvmSuppressWildcards @Nullable Object updateProfile(@Body @NotNull Map<String, Object> map, @NotNull Continuation<Response<Profile>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/ui/logged_in_devices/domain/api/LoggedInDevicesApiService.java": [
+  {
+   "http": "GET",
+   "path": "/mygpapi/v2/get-logged-in-devices",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"/mygpapi/v2/get-logged-in-devices\") @Nullable Object fetchDeviceList(@NotNull Continuation<? super Response<DeviceListResponse>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "/mygpapi/v2/logout-from-other-device",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"/mygpapi/v2/logout-from-other-device\") @JvmSuppressWildcards @Nullable Object logout(@Body @NotNull Map<String, List<Long>> map, @NotNull Continuation<Response<LogoutApiResponse>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/ui/recharge/data/remote/RechargeApiInterface.java": [
+  {
+   "http": "POST",
+   "path": "recharge",
+   "method": "POST",
+   "params": [
+    "@Header(X-Analytics-ID)",
+    "@Body",
+    "@QueryMap"
+   ],
+   "sig": " @POST(\"recharge\") @Nullable Object getRechargeGateway(@Header(\"X-Analytics-ID\") @Nullable String str, @Body @NotNull Recharge recharge, @QueryMap @NotNull HashMap<String, String> hashMap, @NotNull Continuation<? super Response<RechargeResult>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "recharge-and-activate",
+   "method": "POST",
+   "params": [
+    "@Header(X-Analytics-ID)",
+    "@Body",
+    "@QueryMap"
+   ],
+   "sig": " @POST(\"recharge-and-activate\") @Nullable Object rechargeAndActivate(@Header(\"X-Analytics-ID\") @Nullable String str, @Body @NotNull h hVar, @QueryMap @NotNull HashMap<String, String> hashMap, @NotNull Continuation<? super Response<RechargeAndActivateResponse>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "payment-gateway/payment",
+   "method": "POST",
+   "params": [
+    "@Header(X-Analytics-ID)",
+    "@Body"
+   ],
+   "sig": " @POST(\"payment-gateway/payment\") @Nullable Object rechargeByWallet(@Body @NotNull MakePaymentBody makePaymentBody, @Header(\"X-Analytics-ID\") @Nullable String str, @NotNull Continuation<? super Response<MakePaymentResponse>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/ui/my_sims/data/remote/MySimsApiService.java": [
+  {
+   "http": "POST",
+   "path": "v2/customers/recycled-sim-status",
+   "method": "POST",
+   "params": [
+    "@Field(biometric_msisdn)"
+   ],
+   "sig": " @POST(\"v2/customers/recycled-sim-status\") @Nullable Object checkSimRecyleStatus(@Field(\"biometric_msisdn\") @Nullable String str, @NotNull Continuation<? super Response<SimRecyleStatusResponse>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "v2/customers/biometric-msisdn",
+   "method": "POST",
+   "params": [
+    "@Field(last_four_digit_id)"
+   ],
+   "sig": " @POST(\"v2/customers/biometric-msisdn\") @Nullable Object getSimListByBiometric(@Field(\"last_four_digit_id\") @Nullable String str, @NotNull Continuation<? super Response<SimListByBiometricResponse>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "v2/customers/recycled-sim-reconnection-order",
+   "method": "POST",
+   "params": [
+    "@Field(biometric_msisdn)",
+    "@Field(id_type)",
+    "@Field(id_number)",
+    "@Field(nid_dob)"
+   ],
+   "sig": " @POST(\"v2/customers/recycled-sim-reconnection-order\") @Nullable Object reconnectionRequest(@Field(\"biometric_msisdn\") @Nullable String str, @Field(\"id_type\") @Nullable String str2, @Field(\"id_number\") @Nullable String str3, @Field(\"nid_dob\") @Nullable String str4, @NotNull Continuation<? super Resp"
+  }
+ ],
+ "com/portonics/mygp/ui/search/domain/api/SearchApiService.java": [
+  {
+   "http": "GET",
+   "path": "{baseUrl}v1/search",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"{baseUrl}v1/search\")"
+  },
+  {
+   "http": "GET",
+   "path": "{baseUrl}v1/search/suggestion",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"{baseUrl}v1/search/suggestion\")"
+  }
+ ],
+ "com/portonics/mygp/ui/services/quick_shortcut/domain/api/QuickShortcutInterface.java": [
+  {
+   "http": "PATCH",
+   "path": "v1/account-attribute",
+   "method": "PATCH",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @PATCH(\"v1/account-attribute\") @Nullable Object updateAccountAttribute(@Body @NotNull AccountAttributeRequest accountAttributeRequest, @NotNull Continuation<? super Response<AccountAttributeResponse>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/ui/subscription_manager/data/remote/SubscriptionApiService.java": [
+  {
+   "http": "GET",
+   "path": "v1/partners/non-gp/subscription-list",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"v1/partners/non-gp/subscription-list\") @Nullable Object getNonGpSubscriptionList(@NotNull Continuation<? super Response<SubscriptionListResponse>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "v1/partners/subscription/addon-list",
+   "method": "GET",
+   "params": [
+    "@Query(segmentCode)"
+   ],
+   "sig": " @GET(\"v1/partners/subscription/addon-list\") @Nullable Object getSubscriptionAddonList(@Nullable @Query(\"segmentCode\") String str, @NotNull Continuation<? super Response<SubscriptionAddonListResponse>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "v1/partners/subscription-list",
+   "method": "GET",
+   "params": [
+    "@Query(segmentCode)"
+   ],
+   "sig": " @GET(\"v1/partners/subscription-list\") @Nullable Object getSubscriptionList(@Nullable @Query(\"segmentCode\") String str, @NotNull Continuation<? super Response<SubscriptionListResponse>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "v1/partners/subscription/status",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"v1/partners/subscription/status\") @Nullable Object getSubscriptionStatus(@NotNull Continuation<? super Response<SubscriptionStatusResponse>> continuation);"
+  }
+ ],
+ "com/portonics/mygp/ui/subscription_manager/data/remote/SubscriptionPostApiService.java": [
+  {
+   "http": "POST",
+   "path": "v1/partners/non-gp/subscription-purchase",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"v1/partners/non-gp/subscription-purchase\") @Nullable Object nonGpSubscriptionPurchase(@Body @NotNull h hVar, @NotNull Continuation<? super Response<SubscriptionPurchaseResponse>> continuation);"
+  },
+  {
+   "http": "POST",
+   "path": "v1/partners/subscription-purchase",
+   "method": "POST",
+   "params": [
+    "@Body"
+   ],
+   "sig": " @POST(\"v1/partners/subscription-purchase\") @Nullable Object subscriptionPurchase(@Body @NotNull h hVar, @NotNull Continuation<? super Response<SubscriptionPurchaseResponse>> continuation);"
+  }
+ ],
+ "com/mygp/data/catalog/remote/CatalogApiInterface.java": [
+  {
+   "http": "GET",
+   "path": "v3/catalogs",
+   "method": "GET",
+   "params": [
+    "@Header(Cache-Control)",
+    "@Query(bs_user)",
+    "@Query(service_class)",
+    "@Query(exclude_attributes)",
+    "@Query(hash)",
+    "@Query(offer_id)",
+    "@Query(with_personalized_bonus)"
+   ],
+   "sig": " @GET(\"v3/catalogs\") @Nullable Object fetchAllCatalogs(@Header(\"Cache-Control\") @Nullable String str, @Query(\"bs_user\") int i10, @Query(\"service_class\") int i11, @Nullable @Query(\"exclude_attributes\") String str2, @Nullable @Query(\"hash\") String str3, @Nullable @Query(\"offer_id\") String str4, @Nulla"
+  },
+  {
+   "http": "GET",
+   "path": "{baseUrl}/mygp/v3/catalogs",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"{baseUrl}/mygp/v3/catalogs\")"
+  }
+ ],
+ "com/mygp/data/cashback/remote/CashbackApiInterface.java": [
+  {
+   "http": "GET",
+   "path": "catalog-revamp/api/v1/personalized-cashback/{msisdn}",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"catalog-revamp/api/v1/personalized-cashback/{msisdn}\")"
+  }
+ ],
+ "com/mygp/data/cmp/remote/CmpOffersApiInterface.java": [
+  {
+   "http": "GET",
+   "path": "v2/cmp-offers",
+   "method": "GET",
+   "params": [
+    "@Header(Cache-Control)"
+   ],
+   "sig": " @GET(\"v2/cmp-offers\") @Nullable Object getCmpOffers(@Header(\"Cache-Control\") @Nullable String str, @NotNull Continuation<? super Response<CmpOffersResponse>> continuation);"
+  }
+ ],
+ "com/mygp/data/fnf/remote/FnfApiInterface.java": [
+  {
+   "http": "GET",
+   "path": "/mygpapi/fnf-list",
+   "method": "GET",
+   "params": [],
+   "sig": " @GET(\"/mygpapi/fnf-list\") @Nullable Object getFnfList(@NotNull Continuation<? super Response<GetFnfListResponse>> continuation);"
+  }
+ ],
+ "com/mygp/foreignflag/data/ForeignApiService.java": [
+  {
+   "http": "GET",
+   "path": "/mygpapi/balance",
+   "method": "GET",
+   "params": [
+    "@Query(hash)"
+   ],
+   "sig": " @GET(\"/mygpapi/balance\") @Nullable Object getBalance(@NotNull @Query(\"hash\") String str, @NotNull Continuation<? super Response<BalanceDto>> continuation);"
+  },
+  {
+   "http": "GET",
+   "path": "/mygpapi/v1/customers/status",
+   "method": "GET",
+   "params": [
+    "@Query(hash)",
+    "@Query(foreign_flag_enabled)"
+   ],
+   "sig": " @GET(\"/mygpapi/v1/customers/status\") @Nullable Object getForeignCustomerStatus(@NotNull @Query(\"hash\") String str, @NotNull @Query(\"foreign_flag_enabled\") String str2, @NotNull Continuation<? super Response<CustomerStatusDto>> continuation);"
+  }
+ ],
+ "com/mygp/foreignflag/data/ForeignPostApiService.java": [
+  {
+   "http": "POST",
+   "path": "/mygpapi/v1/customers/sim-validity/documents",
+   "method": "POST",
+   "params": [
+    "@Part(document_type)",
+    "@Part(valid_till)"
+   ],
+   "sig": " @POST(\"/mygpapi/v1/customers/sim-validity/documents\") @Nullable @Multipart Object postForeignFlagDoc(@NotNull @Part MultipartBody.Part part, @NotNull @Part(\"document_type\") RequestBody requestBody, @NotNull @Part(\"valid_till\") RequestBody requestBody2, @NotNull Continuation<? super Response<DocUplo"
+  }
+ ],
+ "com/mygp/languagemanager/core/network/LanguageManagerApiService.java": [
+  {
+   "http": "GET",
+   "path": "v1/lang",
+   "method": "GET",
+   "params": [
+    "@Query(feature)"
+   ],
+   "sig": " @GET(\"v1/lang\") @Nullable Object getLanguage(@NotNull @Query(\"feature\") String str, @NotNull Continuation<? super Response<ResponseBody>> continuation);"
+  }
+ ]
+}

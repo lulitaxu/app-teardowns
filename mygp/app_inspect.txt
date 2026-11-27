@@ -1,0 +1,36 @@
+platform: android
+permissions: android.permission.SCHEDULE_EXACT_ALARM, android.permission.RECEIVE_BOOT_COMPLETED, android.permission.ACCESS_NETWORK_STATE, android.permission.ACCESS_WIFI_STATE, android.permission.INTERNET, android.permission.READ_CONTACTS, android.permission.WRITE_EXTERNAL_STORAGE, android.permission.CAMERA, android.permission.ACCESS_COARSE_LOCATION, android.permission.ACCESS_COARSE_UPDATES, android.permission.ACCESS_FINE_LOCATION, android.permission.READ_PHONE_STATE, android.permission.WAKE_LOCK, android.permission.FOREGROUND_SERVICE, android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, com.google.android.gms.permission.AD_ID, android.permission.VIBRATE, android.permission.POST_NOTIFICATIONS, android.permission.CHANGE_NETWORK_STATE, android.permission.USE_EXACT_ALARM, com.android.alarm.permission.SET_ALARM, android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK, android.permission.WRITE_CONTACTS, com.google.android.c2dm.permission.RECEIVE, com.portonics.mygp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION, com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE, android.permission.ACCESS_ADSERVICES_ATTRIBUTION, android.permission.ACCESS_ADSERVICES_AD_ID, android.permission.READ_EXTERNAL_STORAGE
+exported:
+  - type=activity, name=com.portonics.mygp.ui.bkash_sign_up.view.BkashSignUpLandingActivity, exported=True
+  - type=activity, name=com.portonics.mygp.ui.SplashActivity, exported=True
+  - type=activity, name=com.portonics.mygp.ui.login.LoginActivity, exported=True
+  - type=activity, name=com.portonics.mygp.ui.MainActivity, exported=True
+  - type=activity, name=com.portonics.features.usagehistory.view.UsageHistoryActivity, exported=True
+  - type=receiver, name=com.adjust.sdk.AdjustReferrerReceiver, exported=True, permission=android.permission.INSTALL_PACKAGES
+  - type=receiver, name=com.portonics.mygp.receiver.DeviceBootReceiver, exported=True
+  - type=receiver, name=com.portonics.mygp.util.SmsBroadcastReceiver, exported=True
+  - type=activity, name=com.deenislamic.sdk.views.main.MainActivityDeenSDK, exported=True
+  - type=activity, name=com.google.android.gms.tagmanager.TagManagerPreviewActivity, exported=True
+  - type=receiver, name=com.google.firebase.iid.FirebaseInstanceIdReceiver, exported=True, permission=com.google.android.c2dm.permission.SEND
+  - type=activity, name=androidx.compose.ui.tooling.PreviewActivity, exported=True
+  - type=service, name=androidx.work.impl.background.systemjob.SystemJobService, exported=True, permission=android.permission.BIND_JOB_SERVICE
+  - type=receiver, name=androidx.work.impl.diagnostics.DiagnosticsReceiver, exported=True, permission=android.permission.DUMP
+  - type=receiver, name=androidx.profileinstaller.ProfileInstallReceiver, exported=True, permission=android.permission.DUMP
+deep_links:
+  - url=mygp-netcore://, component=com.portonics.mygp.ui.SplashActivity
+  - url=@0x7f1401e4://, component=com.portonics.mygp.ui.login.LoginActivity
+  - url=mygp://, component=com.portonics.mygp.ui.MainActivity
+  - url=https://mygp.grameenphone.com, component=com.portonics.mygp.ui.MainActivity
+  - url=https://www.grameenphone.com, component=com.portonics.mygp.ui.MainActivity
+  - url=https://www.grameenphone.com, component=com.portonics.mygp.ui.MainActivity
+  - url=https://mygp.grameenphone.com, component=com.portonics.mygp.ui.MainActivity
+  - url=tagmanager.c.com.portonics.mygp://, component=com.google.android.gms.tagmanager.TagManagerPreviewActivity
+app: name=com.portonics.mygp.Application, allowBackup=False, usesCleartextTraffic=True, networkSecurityConfig=@0x7f170005
+package: com.portonics.mygp
+version: 5.18.0
+version_code: 456
+min_sdk: 21
+target_sdk: 34
+launcher: com.portonics.mygp.ui.SplashActivity
+dex_files: 6
+native_abis: arm64-v8a, armeabi-v7a, x86, x86_64

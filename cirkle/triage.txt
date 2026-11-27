@@ -1,0 +1,93 @@
+========================================================================
+TRIAGE  /home/hatch/workspace/cirkle-re/sample/cirkle-10.15.3-base.apk
+========================================================================
+type        : ZIP container  ->  Android APK
+size        : 40,136,782 bytes
+entropy     : 7.07/8.0  (high — compressed data or packed/encrypted regions)
+md5         : 8855d8ac2d7bee8db02ae983546aad81
+sha1        : 85dcc8e80b953e35a48212d0966bfd67e5073a0c
+sha256      : 224298cde96c2152dc93bc9a33cea19f1711ba035ebbdd29b3f1b16e2c7abb75
+------------------------------------------------------------------------
+FINGERPRINTS
+  * Kotlin — Kotlin metadata survives R8 and can restore class names
+------------------------------------------------------------------------
+CRYPTO / ENCODING CONSTANTS
+  * ChaCha20 / Salsa20 constant                  file 0xae2ac8
+  * RSA key or certificate (rsaEncryption OID)   file 0x26220ec, file 0x2622471, file 0x2622675
+  * Base64 alphabet                              file 0xadbf94, file 0xef88aa, file 0x128de58
+------------------------------------------------------------------------
+CONTAINER   : Android APK (1653 entries)
+dex files   : 3
+              - AndroidManifest.xml
+              - DebugProbesKt.bin
+              - META-INF/NOTICE.md
+              - META-INF/androidx/annotation/annotation/LICENSE.txt
+              - META-INF/androidx/collection/collection/LICENSE.txt
+              - META-INF/androidx/collection/collection-ktx/LICENSE.txt
+              - META-INF/androidx/constraintlayout/constraintlayout-core/LICENSE.txt
+              - META-INF/androidx/lifecycle/lifecycle-common/LICENSE.txt
+              - META-INF/androidx/lifecycle/lifecycle-common-java8/LICENSE.txt
+              - META-INF/androidx/room/room-common/LICENSE.txt
+              - META-INF/androidx.activity_activity-compose.version
+              - META-INF/androidx.activity_activity-ktx.version
+              ... and 1641 more
+------------------------------------------------------------------------
+INTERESTING STRINGS
+  [url]
+      https://goo.gle/compose-feedback
+      https://developers.facebook.com/docs/android/getting-started#add-app_id
+      https://issuetracker.google.com/issues/241760537
+      https://github.com/adjust/android_sdk#can-i-trigger-an-event-at-application-launch
+      https://issuetracker.google.com/issues/new?component=618491&template=1257717
+      https://issuetracker.google.com/issues/new?component=413106
+      https://issuetracker.google.com/issues/new?component=907884&template=1466542
+      https://developer.android.com/training/articles/direct-boot
+      http://ns.adobe.com/xap/1.0/
+      http://schemas.android.com/apk/res/android
+  [email]
+      android@android.com
+      1@com.google.firebase.encoders.proto.Protobuf
+      pL@d.hc
+  [pem-key/cert]
+      -----BEGIN PUBLIC KEY-----
+  [secret-ish]
+      password
+      AccessToken
+      accessToken
+      Password
+      Api-Key
+      access_token
+      ACCESS_TOKEN
+      ApiKey
+      apiKey
+      api-key
+  [path]
+      /bin/
+      /etc/
+  [toolchain]
+      mono
+------------------------------------------------------------------------
+LONGEST STRINGS (sample)
+  (Ljava/lang/Boolean;Ljava/lang/Integer;Ljava/lang/Boolean;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/util/List;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang
+  (IIILjava/lang/Boolean;Ljava/lang/Integer;Ljava/lang/Boolean;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/util/List;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/l
+  (Ljava/lang/Boolean;Ljava/lang/Integer;Ljava/lang/Boolean;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/util/List;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang
+  CREATE TABLE IF NOT EXISTS `WorkSpec` (`id` TEXT NOT NULL, `state` INTEGER NOT NULL, `worker_class_name` TEXT NOT NULL, `input_merger_class_name` TEXT NOT NULL,
+  INSERT INTO `_new_WorkSpec` (`id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`ru
+  CREATE TABLE IF NOT EXISTS `_new_WorkSpec` (`id` TEXT NOT NULL, `state` INTEGER NOT NULL, `worker_class_name` TEXT NOT NULL, `input_merger_class_name` TEXT NOT 
+  30820268308201d102044a9c4610300d06092a864886f70d0101040500307a310b3009060355040613025553310b3009060355040813024341311230100603550407130950616c6f20416c746f311830
+  INSERT INTO `_new_WorkSpec` (`id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`ru
+  (Lcom/portonics/robi_airtel_super_app/data/api/dto/response/BalanceAlert;Lcom/portonics/robi_airtel_super_app/data/api/dto/response/BalanceAlert;Ljava/lang/Floa
+  CREATE TABLE IF NOT EXISTS `_new_WorkSpec` (`id` TEXT NOT NULL, `state` INTEGER NOT NULL, `worker_class_name` TEXT NOT NULL, `input_merger_class_name` TEXT NOT 
+  INSERT INTO `_new_WorkSpec` (`id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`ru
+  INSERT INTO `_new_WorkSpec` (`id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`ru
+  (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Float;Ljava/lang/String;Lcom/portonics/robi_airtel_super_app/data/api/dto/re
+  CREATE TABLE IF NOT EXISTS `_new_WorkSpec` (`id` TEXT NOT NULL, `state` INTEGER NOT NULL, `worker_class_name` TEXT NOT NULL, `input_merger_class_name` TEXT, `in
+  (Lcom/portonics/robi_airtel_super_app/data/api/dto/response/BalanceAlert;Lcom/portonics/robi_airtel_super_app/data/api/dto/response/BalanceAlert;Ljava/lang/Floa
+------------------------------------------------------------------------
+note: cross-platform framework detected — app logic lives in its container; see references/frameworks-packagers.md
+========================================================================
+SUGGESTED NEXT STEPS
+  - references/android.md — `jadx -d out/ <apk>` then scripts/extract_endpoints.py out/; `apktool d` for resources
+  - Kotlin: Kotlin metadata survives R8 and can restore class names
+  - Crypto constants found: jump to each address in Ghidra (or search memory for the bytes) and follow xrefs to the routine that uses it
+========================================================================

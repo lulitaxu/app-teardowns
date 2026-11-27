@@ -1,0 +1,77 @@
+========================================================================
+TRIAGE  /home/hatch/workspace/mygp-re/sample/mygp-5.18.0.apk
+========================================================================
+type        : ZIP container  ->  Android APK
+size        : 30,933,630 bytes
+entropy     : 7.795/8.0  (very high — likely packed, encrypted, or compressed)
+md5         : bbe4f14c3ec1814e1139016b5e7d6a85
+sha1        : cff6ffec79329f8d82d20d23ccbbd66b2fd034b2
+sha256      : 5c6ea5b7390b30467fce6aa7f74ead325ebe273b647bbc2d6c964d6210ce1efc
+------------------------------------------------------------------------
+FINGERPRINTS
+  * Kotlin — Kotlin metadata survives R8 and can restore class names
+------------------------------------------------------------------------
+CRYPTO / ENCODING CONSTANTS
+  * RSA key or certificate (rsaEncryption OID)   file 0x1d32369, file 0x1d326e2
+------------------------------------------------------------------------
+CONTAINER   : Android APK (4753 entries)
+native ABIs : arm64-v8a, armeabi-v7a, x86, x86_64
+dex files   : 6
+              - META-INF/com/android/build/gradle/app-metadata.properties
+              - META-INF/version-control-info.textproto
+              - assets/dexopt/baseline.prof
+              - assets/dexopt/baseline.profm
+              - classes.dex
+              - classes2.dex
+              - classes3.dex
+              - classes4.dex
+              - classes5.dex
+              - classes6.dex
+              - lib/arm64-v8a/libandroidx.graphics.path.so
+              - lib/arm64-v8a/libtoyger.so
+              ... and 4741 more
+------------------------------------------------------------------------
+INTERESTING STRINGS
+  [url]
+      http://ns.adobe.com/xap/1.0/
+      http://www.w3.org/1999/02/22-rdf-syntax-ns#
+      http://ns.adobe.com/xap/1.0/mm/
+      http://ns.adobe.com/xap/1.0/sType/ResourceRef#
+      http://ns.adobe.com/xap/1.0/sType/ResourceEvent#
+      http://ns.adobe.com/xmp/1.0/DynamicMedia/
+      https://mygptest2.grameenphone.com/.well-known/assetlinks.json
+      https://mygptest2.grameenphone.com
+      http://www.grameenphone.com/privacy-policy
+      http://www.grameenphone.com/terms-use
+  [email]
+      r@V.CY
+      example@gmail.com
+  [secret-ish]
+      password
+  [toolchain]
+      mono
+------------------------------------------------------------------------
+LONGEST STRINGS (sample)
+  " id="W5M0MpCehiHzreSzNTczkc9d"?> <x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="Adobe XMP Core 5.5-c014 79.151481, 2013/03/13-12:09:15        "> <rdf:RDF xmlns:r
+  Enter the Value of Nisab in your local currency. According to Sharia Law, Nisab is the minimum amount a person possesses for over a year in order to be obliged 
+  PLTE!&0"&0!$1"(6!&1 %0 $0&&3!$/((0333$$I!%/"$1!$0"%2!%0"%1!%/!%0!$/!$0 $/#&1 %/ &/$$7''1!%/!$/ %0!%0$$1!$/ $0"&0!%1 $0 $1!$0!%0!%0"%2!$0!%/%%0((6!%0"&1 %/!%0!$0
+  wThe pronunciation of Arabic in Bengali can be difficult because some Arabic letters are not pronounced in the language. Users are encouraged to avoid Bengali p
+   $0 %0$$1!%0"%/!%/ %0 %0333!$2!%0#'2%%2"%0 %/!%1!%0!$/#&0 %0"&0!%/ %/ $/#&1!$0 %0!&/!%0 $0 %0 %/!$/!&0!%0"$1"&1"33 $/!$0 %0 $0 $1"+3!%0"(6#,5$*/!$/!%0!$0!$/ $/!
+  By clicking the Chat services, Visitors/Users agree to the terms & conditions for using this digital platform. Respective visitors/users are solely responsible 
+   After completion of the steps above, a summary appears which tells you whether you are eligible to pay Zakat and, if you are, the zakat that you have to pay ap
+  s not all, are you on a vacation and need sometime away form the callers? Are you focussing on the road whiledriving on busy streets? Are you on roaming and do 
+  In this final step, you need to add your debts and liabilities, the payments that are due on you and debts that you have to give. These amounts are subtracted f
+  In the next step, add the quantity of Gold and silver that you have possessed for more then a year and its price per 10 gram in your local currency. Each type (
+  M12,4.5C7,4.5 2.73,7.61 1,12c1.73,4.39 6,7.5 11,7.5s9.27,-3.11 11,-7.5c-1.73,-4.39 -6,-7.5 -11,-7.5zM12,17c-2.76,0 -5,-2.24 -5,-5s2.24,-5 5,-5 5,2.24 5,5 -2.24,
+  We are constantly working on the development of our app and Islamic content. Your feedback is crucial in helping us identify and rectify any errors promptly. St
+  You have an offer available right now. You can view it by closing this box and shaking your phone. Once you redeem the offer, the countdown will refresh and you
+  IIWJJWIIUIIWHHWJJWIIWIIWJJWIIXIIWGGUIIWLLUIIWHHXJJZJJWIIWIIWIIWIIWIIXIIVFF]FFUUUUIIWHHXHHUHHWEEXHHWJJWIIWHHVKKZJJXIIWDDUIIWIIWIIIIIWIIWIIWJJVJJVIIWHHXIIXIIVHHXI
+  PLTE0%:+'7+&7-&6,'90*50(8,'7-&9-&9-'7)&6,(8,'8,'7.'7+&8,&7+'7+'8,'8+&90 @00@-'9,&9,'8-'7+&9+&8+'7,'7)&9,%9-'8,(8**5-%8,&8*%8-(8+'7-&8  @((8*%:,&7-(8*%5,'8( 8,'9
+------------------------------------------------------------------------
+note: cross-platform framework detected — app logic lives in its container; see references/frameworks-packagers.md
+========================================================================
+SUGGESTED NEXT STEPS
+  - references/android.md — `jadx -d out/ <apk>` then scripts/extract_endpoints.py out/; `apktool d` for resources
+  - Kotlin: Kotlin metadata survives R8 and can restore class names
+  - Crypto constants found: jump to each address in Ghidra (or search memory for the bytes) and follow xrefs to the routine that uses it
+========================================================================

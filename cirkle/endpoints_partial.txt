@@ -1,0 +1,256 @@
+======================================================================
+NETWORK/CRYPTO SURFACE  (15928 files scanned)
+======================================================================
+
+[Declared endpoints (annotations / client calls)]  235 distinct
+  POST /package/api/v2/purchase/package
+      sources/defpackage/i96.java:116, sources/defpackage/i96.java:134, sources/defpackage/i96.java:140
+  GET /account/api/v1/roaming/is-active
+      sources/defpackage/e97.java:46, sources/defpackage/e97.java:67
+  GET /billing/api/v1/payment/invoice-details
+      sources/defpackage/qi0.java:37, sources/defpackage/pi0.java:77
+  GET /billing/api/v1/recharge/info
+      sources/defpackage/pi0.java:83, sources/defpackage/pi0.java:92
+  GET /general/api/v1/sso
+      sources/defpackage/kd7.java:15, sources/defpackage/v22.java:41
+  GET /loyalty/loyalty/api/v1/location-based-partners
+      sources/defpackage/f55.java:66, sources/defpackage/f55.java:88
+  GET /package/api/v2/roaming/pack-list
+      sources/defpackage/e97.java:64, sources/defpackage/e97.java:79
+  GET account/api/v1/loyalty-and-coin
+      sources/defpackage/sq6.java:34, sources/defpackage/sq6.java:37
+  GET package/api/v2/upselling-recharge-offers
+      sources/defpackage/o07.java:14, sources/defpackage/o07.java:17
+  POST /account/api/v1/roaming/passport
+      sources/defpackage/e97.java:88, sources/defpackage/e97.java:94
+  POST /api/v1/customer/auth/he/login
+      sources/defpackage/tv5.java:15, sources/defpackage/e30.java:39
+  POST /package/api/v1/gift/package/send
+      sources/defpackage/i96.java:128, sources/defpackage/i96.java:137
+  POST /package/api/v2/purchase/easyplan
+      sources/defpackage/lo2.java:31, sources/defpackage/lo2.java:40
+  POST account/api/v1/sim-details
+      sources/defpackage/iu7.java:19, sources/defpackage/iu7.java:22
+  DELETE /billing/api/v1/favorite-recharges/{id}
+      sources/defpackage/qi0.java:25
+  DELETE /billing/api/v1/payment/accounts/{id}/{method}
+      sources/defpackage/pi0.java:86
+  DELETE /subscription/api/v1/auto-recharge/delete/{id}
+      sources/defpackage/j40.java:32
+  GET /account/api/v1/complaints/{complaint_id}/questionnaire
+      sources/defpackage/v22.java:59
+  GET /account/api/v1/corporate-profile
+      sources/defpackage/r11.java:71
+  GET /account/api/v1/feedback/categories
+      sources/defpackage/v22.java:35
+  ... 215 more (full list: --json > endpoints.json, then grep it)
+
+[URLs (http/https/ws)]  54 distinct
+  https://developers.facebook.com/docs/android/getting-started#add-app_id
+      sources/defpackage/ir3.java:63, sources/defpackage/ir3.java:90, sources/com/facebook/login/DeviceAuthDialog.java:290 (+1 more)
+  https://certman.onmohub.com
+      resources/res/values/arrays.xml:19, resources/res/values/arrays.xml:53, resources/res/values/arrays.xml:87
+  https://firebase.google.com/support/privacy/init-options
+      sources/com/google/firebase/installations/FirebaseInstallations.java:38, sources/com/google/firebase/installations/FirebaseInstallations.java:39, sources/com/google/firebase/installations/FirebaseInstallations.java:46
+  http://shop.contentstore.onmobile.com
+      resources/res/values/arrays.xml:23, resources/res/values/arrays.xml:91
+  https://app-measurement.com/a
+      sources/defpackage/oua.java:156, sources/defpackage/g8a.java:159
+  https://app-measurement.com/s/d
+      sources/defpackage/oua.java:95, sources/defpackage/g8a.java:160
+  https://coms.onmohub.com
+      resources/res/values/arrays.xml:13, resources/res/values/arrays.xml:81
+  https://graph.%s
+      sources/defpackage/ir3.java:175, sources/defpackage/ir3.java:184
+  https://onlinesim.robi.com.bd/airtel/newconnection/1/2852/registration
+      resources/res/values/strings.xml:1363, resources/res/values/strings.xml:1364
+  http://rbtqa.onmobile.com
+      resources/res/values/arrays.xml:57
+  https://.facebook.com
+      sources/defpackage/mz8.java:658
+  https://analytics.us.tiktok.com/api/v1/app_sdk/cache/config
+      sources/com/tiktok/util/UrlConst.java:19
+  https://analytics.us.tiktok.com/api/v1/app_sdk/config
+      sources/com/tiktok/util/UrlConst.java:27
+  https://app
+      sources/com/adjust/sdk/network/UrlStrategy.java:51
+  https://app.%s
+      sources/com/adjust/sdk/Constants.java:15
+  https://app.adjust.com
+      sources/com/adjust/sdk/Constants.java:14
+  https://app.adjust.io
+      sources/com/adjust/sdk/network/UrlStrategy.java:14
+  https://facebook.com
+      sources/defpackage/mz8.java:657
+  https://facebook.com/device?user_code=%1$s&qr=1
+      sources/com/facebook/login/a.java:103
+  https://fastly.picsum.photos/id/0/5000/3333.jpg?hmac=_j6ghY5fCfSD6tvtcV74zXivkJSPIfR9B8w34XeQmvU
+      sources/defpackage/yq7.java:92
+  ... 34 more (full list: --json > endpoints.json, then grep it)
+
+[Hostnames in string literals]  46 distinct
+  facebook.com
+      resources/res/values/strings.xml:337, resources/res/values-af/strings.xml:45, resources/res/values-ar/strings.xml:47 (+5 more)
+  www.bd.airtel.com
+      resources/res/values/strings.xml:459, resources/res/values/strings.xml:460, resources/res/values/strings.xml:462 (+4 more)
+  app-measurement.com
+      sources/defpackage/oua.java:89, sources/defpackage/oua.java:95, sources/defpackage/oua.java:156 (+3 more)
+  copy.ai
+      resources/res/raw/auto_payment_lottie.json:11, resources/res/raw/auto_payment_lottie.json:387, resources/res/raw/auto_payment_lottie.json:615 (+2 more)
+  developers.facebook.com
+      sources/defpackage/ir3.java:63, sources/defpackage/ir3.java:90, sources/com/facebook/login/DeviceAuthDialog.java:290 (+1 more)
+  instagram.com
+      sources/defpackage/ir3.java:81, sources/defpackage/ir3.java:183, sources/defpackage/r03.java:53 (+1 more)
+  shop.contentstore.onmobile.com
+      resources/res/values/arrays.xml:17, resources/res/values/arrays.xml:23, resources/res/values/arrays.xml:85 (+1 more)
+  analytics.us.tiktok.com
+      sources/com/tiktok/TikTokBusinessSdk.java:53, sources/com/tiktok/util/UrlConst.java:19, sources/com/tiktok/util/UrlConst.java:27
+  certman.onmohub.com
+      resources/res/values/arrays.xml:19, resources/res/values/arrays.xml:53, resources/res/values/arrays.xml:87
+  firebase.google.com
+      sources/com/google/firebase/installations/FirebaseInstallations.java:38, sources/com/google/firebase/installations/FirebaseInstallations.java:39, sources/com/google/firebase/installations/FirebaseInstallations.java:46
+  play.google.com
+      resources/AndroidManifest.xml:802, resources/res/values/strings.xml:1043, sources/com/portonics/robi_airtel_super_app/ui/ui_utils/a.java:740
+  rbtqa.onmobile.com
+      resources/res/values/arrays.xml:47, resources/res/values/arrays.xml:51, resources/res/values/arrays.xml:57
+  type.googleapis.com
+      sources/defpackage/ta0.java:164, sources/defpackage/dm7.java:200, sources/defpackage/jn3.java:290
+  app.adjust.com
+      sources/com/adjust/sdk/Constants.java:13, sources/com/adjust/sdk/Constants.java:14
+  coms.onmohub.com
+      resources/res/values/arrays.xml:13, resources/res/values/arrays.xml:81
+  dispatchers.io
+      sources/defpackage/fa2.java:37, sources/defpackage/fa2.java:47
+  fastly.picsum.photos
+      sources/defpackage/ag5.java:72, sources/defpackage/yq7.java:92
+  google-analytics.com
+      sources/defpackage/oua.java:134, sources/defpackage/g8a.java:213
+  onlinesim.robi.com.bd
+      resources/res/values/strings.xml:1363, resources/res/values/strings.xml:1364
+  adjust.com
+      sources/com/adjust/sdk/AdjustLinkResolution.java:13
+  ... 26 more (full list: --json > endpoints.json, then grep it)
+
+[API path templates]  39 distinct
+  /account/api/v1/roaming/is-active
+      sources/defpackage/e97.java:46, sources/defpackage/e97.java:67
+  /account/api/v1/roaming/passport
+      sources/defpackage/e97.java:88, sources/defpackage/e97.java:94
+  /api/v1/customer/auth/he/login
+      sources/defpackage/tv5.java:15, sources/defpackage/e30.java:39
+  /account/api/v1/complaints
+      sources/defpackage/v22.java:44
+  /account/api/v1/complaints/{complaint_id}/questionnaire
+      sources/defpackage/v22.java:59
+  /account/api/v1/corporate-profile
+      sources/defpackage/r11.java:71
+  /account/api/v1/experience/record
+      sources/defpackage/v22.java:38
+  /account/api/v1/feedback
+      sources/defpackage/v22.java:47
+  /account/api/v1/feedback/categories
+      sources/defpackage/v22.java:35
+  /account/api/v1/feedback/list
+      sources/defpackage/v22.java:53
+  /account/api/v1/roaming/email/verify-otp
+      sources/defpackage/e97.java:76
+  /account/api/v1/roaming/is-latched
+      sources/defpackage/e97.java:118
+  /account/api/v1/roaming/quota
+      sources/defpackage/e97.java:100
+  /account/api/v1/roaming/quota/eligibility
+      sources/defpackage/e97.java:49
+  /account/api/v1/volte
+      sources/defpackage/o79.java:21
+  /account/api/v1/volte/eligibility
+      sources/defpackage/o79.java:18
+  /account/api/v2/complaints
+      sources/defpackage/v22.java:50
+  /account/api/v2/complaints/{complaint_id}
+      sources/defpackage/v22.java:56
+  /account/api/v2/roaming/balance
+      sources/defpackage/e97.java:43
+  /account/api/v2/roaming/email/send-otp
+      sources/defpackage/e97.java:103
+  ... 19 more (full list: --json > endpoints.json, then grep it)
+
+[Networking libraries]  4 distinct
+  HttpURLConnection
+      sources/defpackage/sa2.java:7, sources/defpackage/sa2.java:11, sources/defpackage/sa2.java:13 (+5 more)
+  Retrofit
+      sources/defpackage/t32.java:10, sources/defpackage/t32.java:227, sources/defpackage/t32.java:238 (+5 more)
+  WebSocket
+      sources/com/facebook/stetho/inspector/DevtoolsSocketHandler.java:10, sources/com/facebook/stetho/inspector/DevtoolsSocketHandler.java:27, sources/com/facebook/stetho/inspector/protocol/module/Page.java:115 (+5 more)
+  OkHttp
+      resources/META-INF/native-image/okhttp/okhttp/native-image.properties:1, sources/defpackage/hp.java:19, sources/defpackage/hp.java:21 (+2 more)
+
+[Auth / header markers]  10 distinct
+  ApiKey
+      sources/com/google/firebase/FirebaseOptions.java:125, sources/com/onmobile/rbtsdkui/a.java:3, sources/com/onmobile/rbtsdkui/a.java:14 (+5 more)
+  access_token
+      sources/defpackage/ir3.java:84, sources/defpackage/ir3.java:86, sources/defpackage/ir3.java:100 (+5 more)
+  apiKey
+      sources/defpackage/zo3.java:175, sources/defpackage/zo3.java:177, sources/defpackage/zo3.java:180 (+5 more)
+  hmac
+      sources/defpackage/ag5.java:72, sources/defpackage/yq7.java:92, sources/com/onmobile/rbtsdkui/http/api_action/dtos/CryptoExchangeDto.java:12 (+5 more)
+  authorization
+      sources/defpackage/sy3.java:31, sources/com/adjust/sdk/network/ActivityPackageSender.java:92, sources/com/adjust/sdk/sig/Signer.java:64 (+1 more)
+  Authorization
+      sources/defpackage/fg9.java:196, sources/com/adjust/sdk/network/ActivityPackageSender.java:285
+  HMAC
+      sources/defpackage/wo6.java:22, sources/defpackage/jn3.java:284
+  ACCESS_TOKEN
+      sources/defpackage/sj6.java:101
+  API_KEY
+      resources/AndroidManifest.xml:265
+  Hmac
+      sources/defpackage/wo6.java:47
+
+[Crypto markers]  19 distinct
+  AES
+      sources/defpackage/p.java:33, sources/defpackage/zg9.java:51, sources/defpackage/zg9.java:53 (+5 more)
+  Cipher.getInstance
+      sources/defpackage/nl9.java:26, sources/defpackage/zg9.java:51, sources/defpackage/dp.java:99 (+5 more)
+  DES
+      resources/res/values-ca/strings.xml:9, resources/res/values-es-rUS/strings.xml:9, resources/res/values-es/strings.xml:9 (+5 more)
+  GCM
+      sources/defpackage/aa5.java:10, sources/defpackage/dp.java:12, sources/defpackage/dp.java:98 (+5 more)
+  KeyStore
+      sources/defpackage/dp.java:6, sources/defpackage/dp.java:119, sources/defpackage/ep.java:6 (+5 more)
+  RSA
+      sources/defpackage/nl9.java:24, sources/defpackage/nl9.java:26, sources/defpackage/nl9.java:38 (+5 more)
+  SHA-256
+      sources/defpackage/rda.java:40, sources/defpackage/zxa.java:49, sources/defpackage/mz8.java:561 (+5 more)
+  SHA1
+      sources/defpackage/h41.java:32, sources/defpackage/vv3.java:13, sources/defpackage/w9a.java:29 (+5 more)
+  SecretKeySpec
+      sources/defpackage/zg9.java:17, sources/defpackage/zg9.java:53, sources/defpackage/pn9.java:7 (+5 more)
+  javax.crypto
+      sources/defpackage/nl9.java:13, sources/defpackage/nl9.java:14, sources/defpackage/nl9.java:15 (+5 more)
+  HMAC
+      sources/defpackage/wo6.java:22, sources/defpackage/wo6.java:31, sources/defpackage/wo6.java:34 (+4 more)
+  SHA256
+      sources/defpackage/h41.java:34, sources/defpackage/vv3.java:21, sources/defpackage/aw3.java:41 (+4 more)
+  SHA512
+      sources/defpackage/h41.java:36, sources/defpackage/vv3.java:29, sources/defpackage/aw3.java:49 (+4 more)
+  CBC
+      sources/defpackage/zg9.java:51, sources/com/onmobile/rbtsdkui/sdkexception/SDKUtils.java:216, sources/com/onmobile/rbtsdkui/sdkexception/SDKUtils.java:235 (+1 more)
+  ECB
+      sources/defpackage/nl9.java:26, sources/defpackage/se.java:35, sources/com/adjust/sdk/sig/c.java:43 (+1 more)
+  SHA-1
+      sources/com/facebook/stetho/websocket/WebSocketHandler.java:58, sources/com/google/firebase/crashlytics/internal/common/CommonUtils.java:50, sources/com/google/firebase/messaging/GmsRpc.java:90 (+1 more)
+  MD5
+      sources/defpackage/l68.java:114, sources/okio/ByteString.java:347
+  PBKDF2
+      sources/defpackage/pn9.java:15
+  SHA-512
+      sources/okio/ByteString.java:372
+
+[Secret-shaped strings (VERIFY — may be false positives; masked)]  2 distinct
+  AIza…OaO4 (len 39)
+      resources/AndroidManifest.xml:266
+  AIza…rdek (len 39)
+      resources/res/values/strings.xml:655
+
+----------------------------------------------------------------------
+Leads, not conclusions: confirm each against the code or live traffic.

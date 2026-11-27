@@ -1,0 +1,73 @@
+
+### com/mygp/dialogs/data/DialogApiService.java
+- GET @Url :: fetchTncContent(@Url( @NotNull String str, @NotNull Continuation<? super Response<TncContent>> continuation))
+
+### com/portonics/mygp/api/AuthInterface.java
+- GET @Url :: getCode(@Url( @NotNull String str, @NotNull Continuation<? super Response<CodeResponse>> continuation))
+- GET @Url :: getMsisdn(@Url( @NotNull String str, @NotNull Continuation<? super Response<MsisdnResponse>> continuation))
+
+### com/portonics/mygp/api/BannerInterface.java
+- GET @Url :: getGuestBanners(@Url( @NotNull String str, @HeaderMap @Nullable Map<String, String> map, @NotNull Continuation<? super Response<BannerResponse>> continuation))
+
+### com/portonics/mygp/api/BplInterface.java
+- GET @Url :: getData(@Url( String str))
+- POST @Url :: sendData(@Url( String str, @Body Score score))
+
+### com/portonics/mygp/api/CardsInterface.java
+- GET @Url :: fetchChildCardsByParentId(@Url( @NotNull String str, @NotNull @Query())
+- GET @Url :: getCardsById(@Url( @NotNull String str, @HeaderMap @Nullable Map<String, String> map, @NotNull Continuation<? super Response<Card>> continuation))
+- GET @Url :: getExploreCards(@Url( @NotNull String str, @NotNull @Query())
+- GET @Url :: getHomeCards(@Url( @NotNull String str, @Query())
+- GET @Url :: getInfiniteCards(@Url( @NotNull String str, @NotNull @Query())
+- PATCH @Url :: updateNewsSocialCount(@Url( @NotNull String str, @Body @NotNull com.google.gson.h hVar, @NotNull Continuation<? super Response<CardSocialCount>> continuation))
+- PATCH @Url :: updateSocialCount(@Url( @NotNull String str, @Body @NotNull com.google.gson.h hVar, @NotNull Continuation<? super Response<CardSocialCount>> continuation))
+
+### com/portonics/mygp/api/CricketInterface.java
+- GET @Url :: getMatchDetails(@Url( String str))
+- GET @Url :: getMatches(@Url( String str))
+
+### com/portonics/mygp/api/FlexiplanInterface.java
+- GET @Url :: getGuestFlexiplan(@Url( @NotNull String str, @Header())
+
+### com/portonics/mygp/api/GenericSBApiService.java
+- GET @Url :: getGenericSBContent(@Url( @NotNull String str, @NotNull Continuation<? super Response<GenericSBResponse>> continuation))
+
+### com/portonics/mygp/api/InfiniteCardsInterface.java
+- GET @Url :: getInfiniteCards(@Url( @NotNull String str, @NotNull @Query())
+
+### com/portonics/mygp/api/IslamiyatInterface.java
+- GET @Url :: getPrayerTimes(@Url( String str, @Query())
+
+### com/portonics/mygp/api/LiveScoreApiService.java
+- GET @Url :: fetchAllLiveScore(@Url( @NotNull String str, @NotNull Continuation<? super Response<AllScoreRawResponse>> continuation))
+- GET @Url :: fetchCricketLiveScore(@Url( @NotNull String str, @NotNull Continuation<? super Response<CricketLiveScoreResponse>> continuation))
+- GET @Url :: fetchFootballLiveScore(@Url( @NotNull String str, @NotNull Continuation<? super Response<FootballLiveScoreResponse>> continuation))
+
+### com/portonics/mygp/api/NewsInterface.java
+- GET @Url :: getNews(@Url( @Nullable String ss))
+
+### com/portonics/mygp/api/PartnerInterface.java
+- POST @Url :: fetchPartnerServiceToken(@Url( @Nullable String str, @Body @NotNull com.google.gson.h hVar, @NotNull Continuation<? super Response<PartnerServiceToken>> continuation))
+- POST @Url :: getToken(@Url( @Nullable String str, @Body @NotNull com.google.gson.h hVar, @NotNull Continuation<? super Response<PartnerToken>> continuation))
+- POST @Url :: getTokenDeenSdk(@Url( @Nullable String str, @NotNull Continuation<? super Response<PartnerServiceToken>> continuation))
+
+### com/portonics/mygp/api/PreToPostInterface.java
+- GET @Url :: checkEligibility(@Url( String str))
+- GET @Url :: checkPreToPostEligibility(@Url( String str))
+- POST @Url :: migrateToPostPaid(@Url( String str, @Body com.google.gson.h hVar))
+- POST @Url :: migration(@Url( String str, @Body com.google.gson.h hVar))
+
+### com/portonics/mygp/api/PromotionInterface.java
+- POST @Url :: getPromotionsForGuest(@Url( @Nullable String str, @Header())
+
+### com/portonics/mygp/api/ScoreInterface.java
+- GET @Url :: getScore(@Url( String str))
+
+### com/portonics/mygp/api/WeatherInterface.java
+- GET @Url :: getDistrictName(@Url( String str))
+- GET @Url :: getWeather(@Url( String str, @QueryMap Map<String, String> map))
+
+### com/portonics/mygp/ui/dynamicPageV2/data/DynamicPageV2Api.java
+- GET @Url :: getData(@Url( @NotNull String str, @NotNull Continuation<? super Response<BaseResponse<a>>> continuation))
+
+URL_STYLE_TOTAL=35
